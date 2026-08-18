@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T22:15:00Z",
+  "_captured_run_id": "r_68671ab3bf3746bea64a26fe92e6ed20",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote eviction_raw (17 rows, 27 columns).",
+    "NOTE: Wrote eviction_analytic_file (17 rows, 24 columns).",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

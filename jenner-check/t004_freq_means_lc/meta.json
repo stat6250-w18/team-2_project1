@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_freq_means_lc",
+  "source_file": "STAT6250-01_w18-team-2_project1_data_analysis_by_LC.sas",
+  "source_blob_sha": "4db0baa2e0540b9fecf114d41085ac361f380df4",
+  "source_commit": "70e18a685dd76c92ed66a2b4dd6a9c67459a9d3c",
+  "notes": "LC's mixed-procedure study: PROC FREQ (non-payment by neighborhood, renamed via the prep file's Neighborhood label) piped into PROC PRINT, PROC MEANS across all 18 cause indicators, and PROC FREQ by year piped into PROC SGPLOT (series + scatter). The %include'd data-preparation step (PROC HTTP + PROC IMPORT of the real Eviction_Notices.xls) was replaced with 14 inline DATALINES rows carrying the exact real column layout. The PROC PRINT firstobs/obs window was narrowed from firstobs=2 obs=5 to firstobs=1 obs=4 to fit the smaller 2-neighborhood sample; the three procedure blocks and their titles/footnotes are otherwise unchanged."
+}

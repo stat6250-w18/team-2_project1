@@ -1,0 +1,59 @@
+
+  Obs  Eviction_ID  Eviction_Notice_Source_Zipcode   File_Date  Non_Payment  Breach  Nuisance  Illegal_Use  Failure_to_Sign_Renewal  Access_Denial  Unapproved_Subtenant  Owner_Move_In  Demolition  Capital_Improvement  Substantial_Rehab  Ellis_Act_WithDrawal  Condo_Conversion  Roommate_Same_Unit  Other_Cause  Late_Payments  Lead_Remediation  Development  Good_Samaritan_Ends  Supervisor_District  Neighborhoods___Analysis_Boundar
+-----  -----------  ------------------------------  ----------  -----------  ------  --------  -----------  -----------------------  -------------  --------------------  -------------  ----------  -------------------  -----------------  --------------------  ----------------  ------------------  -----------  -------------  ----------------  -----------  -------------------  -------------------  --------------------------------
+    1  M172475                               94121  03/01/2017            0       0         0            0                        0              0                     0              0           0                    0                  0                     0                 0                   0            0              0                 0            0                    0                    1  Outer Richmond
+    2  M172687                               94122  03/03/2017            0       0         0            0                        0              0                     0              1           0                    0                  0                     0                 0                   0            0              0                 0            0                    0                    5  Inner Sunset
+    3  M172665                               94110  03/03/2017            1       0         0            0                        0              0                     0              0           0                    0                  0                     0                 0                   0            0              0                 0            0                    0                    9  Mission
+    4  M172474                               94109  03/01/2017            0       0         0            0                        0              0                     0              1           0                    0                  0                     0                 0                   0            0              0                 0            0                    0                    2  Western Addition
+    5  M172571                               94109  03/02/2017            0       1         0            0                        0              0                     0              0           0                    0                  0                     0                 0                   0            0              0                 0            0                    0                    6  Tenderloin
+    6  M172642                               94110  03/02/2017            0       0         0            1                        0              0                     0              0           0                    0                  0                     0                 0                   0            0              0                 0            0                    0                    9  Mission
+    7  M172623                               94131  03/02/2017            0       0         0            0                        1              0                     0              0           0                    0                  0                     0                 0                   0            0              0                 0            0                    0                    8  Glen Park
+    8  M172560                               94122  02/28/2017            0       0         0            0                        0              0                     0              0           0                    0                  0                     1                 0                   0            0              0                 0            0                    0                    4  Sunset/Parkside
+    9  M132001                               94102  05/14/2013            0       0         0            0                        0              0                     0              0           0                    0                  0                     0                 0                   0            0              0                 0            0                    0                    6  Tenderloin
+   10  M132002                               94109  06/02/2013            0       0         0            0                        0              0                     0              1           0                    0                  0                     0                 0                   0            0              0                 0            0                    0                    2  Nob Hill
+   11  M142001                               94117  04/11/2014            0       0         1            0                        0              0                     0              0           0                    0                  0                     0                 0                   0            0              0                 0            0                    0                    5  Haight Ashbury
+   12  M142002                               94115  08/22/2014            0       0         0            0                        0              0                     0              0           1                    0                  0                     0                 0                   0            0              0                 0            0                    0                    2  Western Addition
+   13  M152001                               94122  01/19/2015            0       0         0            0                        0              0                     0              0           0                    1                  0                     0                 0                   0            0              0                 0            0                    0                    4  Inner Sunset
+   14  M152002                               94109  09/09/2015            0       0         0            0                        0              0                     0              0           0                    0                  1                     0                 0                   0            0              0                 0            0                    0                    6  Tenderloin
+   15  M162001                               94131  02/17/2016            0       0         0            0                        0              0                     0              0           0                    0                  0                     0                 1                   0            0              0                 0            0                    0                    8  Noe Valley
+   16  M162002                               94122  11/23/2016            0       0         0            0                        0              0                     0              0           0                    0                  0                     0                 0                   1            0              0                 0            0                    0                    4  Inner Sunset
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: eviction_analytic_file
+Observations:  16
+Variables:     24
+
+Variables (in alphabetical order):
+
+  #  Variable                          Type    Len  Format     Label
+---  --------------------------------  ----  -----  ---------  -----
+  1  Access_Denial                      Num      8             
+  2  Breach                             Num      8             
+  3  Capital_Improvement                Num      8             
+  4  Condo_Conversion                   Num      8             
+  5  Demolition                         Num      8             
+  6  Development                        Num      8             
+  7  Ellis_Act_WithDrawal               Num      8             
+  8  Eviction_ID                       Char      8             
+  9  Eviction_Notice_Source_Zipcode     Num      8             
+ 10  Failure_to_Sign_Renewal            Num      8             
+ 11  File_Date                          Num      8  MMDDYY10.  
+ 12  Good_Samaritan_Ends                Num      8             
+ 13  Illegal_Use                        Num      8             
+ 14  Late_Payments                      Num      8             
+ 15  Lead_Remediation                   Num      8             
+ 16  Neighborhoods___Analysis_Boundar  Char     30             
+ 17  Non_Payment                        Num      8             
+ 18  Nuisance                           Num      8             
+ 19  Other_Cause                        Num      8             
+ 20  Owner_Move_In                      Num      8             
+ 21  Roommate_Same_Unit                 Num      8             
+ 22  Substantial_Rehab                  Num      8             
+ 23  Supervisor_District                Num      8             
+ 24  Unapproved_Subtenant               Num      8             
+
+-------------------------------------------------------------------------------
+

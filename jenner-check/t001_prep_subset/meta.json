@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_prep_subset",
+  "source_file": "STAT6250-01_w18-team-2_project1_data_preparation.sas",
+  "source_blob_sha": "4f4289e5cb999feac2e3414a9f412103b6d3c7a4",
+  "source_commit": "70e18a685dd76c92ed66a2b4dd6a9c67459a9d3c",
+  "notes": "Data-prep pipeline: dedup check, RETAIN/KEEP subset to the 22 cause-of-eviction indicator columns, a derived `year` dataset from File_Date, a merge back onto the analytic file, and the Neighborhood rename. PROC HTTP + PROC IMPORT (dbms=xls) fetch of the real 15MB Eviction_Notices.xls (confirmed genuine SF Dept. of Building Inspection open data, data.sfgov.org) replaced with 16 inline DATALINES rows carrying the exact real column layout so the DATA-step logic runs unmodified."
+}

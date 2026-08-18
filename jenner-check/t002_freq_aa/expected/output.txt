@@ -1,0 +1,69 @@
+                 Research Question: Which supervisor district was evicted the most due to development?
+Rationale: This will help each district identify if people are being evicted due to development and if so, a project plan to improve it.
+
+                                                   The FREQ Procedure
+
+Table of Supervisor_District by Development
+
+Frequency
+Percent
+
+Supervisor_District |         1 |      Total
+--------------------+-----------+-----------
+6                   |         1 |          1
+                    |    100.00 |     100.00
+--------------------+-----------+-----------
+Total               |         1 |          1
+
+
+Based on the above output, we can find the district number with the most evictions listed from greatest to least due to development.
+It seems like Supervising District 6 had the most evictions due to development.
+However, this does not specifiy which neighborhoods in the district so a follow-up analysis would be useful.
+                    Research Question: Which neighborhoods were evicted due to illegal use the most?
+Rationale: This could help us better understand use of illegal substances so the city can apply resources to help the problem.
+
+                                                   The FREQ Procedure
+
+Table of Neighborhoods___Analysis_Boundar by Illegal_Use
+
+Frequency
+Percent
+
+Neighborhoods___Analysis_Boundar |         1 |      Total
+---------------------------------+-----------+-----------
+Mission                          |         3 |          3
+                                 |    100.00 |     100.00
+---------------------------------+-----------+-----------
+Total                            |         3 |          3
+
+
+Based on the above output, we can find which neighborhood was evicted listed from greatest to least due to illegal use.
+The neighborhood with the most evictions due to illegal use is Mission.
+The second neighborhood with the most evictions due to illegal use is Tenderloin.
+          Research Question: Which neighborhoods were evicted the most due to failure of signing the renewal?
+Rationale: This could help us better understand the relationship between the variable 'Neighborhoods___Analysis_Boundar' and 'Failure_to_Sign_Renewal'
+
+                                                   The FREQ Procedure
+
+Table of Neighborhoods___Analysis_Boundar by Failure_to_Sign_Renewal
+
+Frequency
+Percent
+
+Neighborhoods___Analysis_Boundar |         1 |      Total
+---------------------------------+-----------+-----------
+Bayview Hunters Point            |         1 |          1
+                                 |     33.33 |      33.33
+---------------------------------+-----------+-----------
+Glen Park                        |         1 |          1
+                                 |     33.33 |      33.33
+---------------------------------+-----------+-----------
+North Beach                      |         1 |          1
+                                 |     33.33 |      33.33
+---------------------------------+-----------+-----------
+Total                            |         3 |          3
+
+
+Based on the above output, we can find which neighborhoods was evicted listed from greatest to least due to failure of signing the renewal.
+North Beach had the most evictions due to failure to sign the renewal.
+The second neighborhood with the most evictions due to failure to sign the renewal is Bayview Hunters Point.
