@@ -1,0 +1,63 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA eviction_raw
+
+NOTE: Processing inline DATALINES (14 lines)
+
+NOTE: Read 14 rows from DATALINES.
+NOTE: Wrote eviction_raw (14 rows, 27 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA eviction_analytic_file
+
+
+NOTE: Read 14 rows from eviction_raw.
+NOTE: Wrote eviction_analytic_file (14 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA year
+
+
+NOTE: Read 14 rows from Eviction_analytic_file.
+NOTE: Wrote year (14 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA countnonpymt
+
+
+NOTE: Read 14 rows from Eviction_analytic_file.
+NOTE: Wrote countnonpymt (14 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: Which neighborhood has the most late payments?.
+NOTE: Option TITLE2 changed to Rationale: This would help determine which neighborhoods are more likely to benefit from financial assistance..
+NOTE: Option FOOTNOTE1 changed to Based on the findings above, we can find the neighborhoods with non-payment evictions sorted by most to least evictions by non-payment..
+NOTE: Option FOOTNOTE2 changed to The Mission district has the most evictions due to non-payments; 10.1641% of all evictions for non-payments were in the Mission district.
+NOTE: Option FOOTNOTE3 changed to Rising rent prices may be driving the high evictions..
+NOTE: PROC FREQ
+NOTE: Output dataset nonpym has 2 observations and 4 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=nonpym
+
+NOTE: PROC PRINT completed: 2 observations printed, 4 variables
+NOTE: Option TITLE changed to Research Question: What the most likely reason for evictions?.
+NOTE: Option TITLE2 changed to Rationale: This could help policy makers and orginzations target policies that could alliviate evictions..
+NOTE: Option FOOTNOTE1 changed to Based on the findings above, we see the number of evictions for each type of evictions..
+NOTE: Option FOOTNOTE2 changed to Owner Move In is the most likely cause for an eviction..
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Research Question: What is the trend for the number of evictions between 1997-2017?.
+NOTE: Option TITLE2 changed to Rationale: This identifies wether evictions have increased, decreased or have had no change.
+NOTE: Option TITLE3 changed to since 1997 and helps policy makers, orginizations and developers understand what current evictions.
+NOTE: Option TITLE4 changed to are relative to what they used to be. This helps policy makers identify key policies that affect housing and evictions..
+NOTE: Option FOOTNOTE1 changed to Based on the findings above, we can see how many evictions there were per year..
+NOTE: Option FOOTNOTE2 changed to Evictions decreased a lot in 2017, however, it should be noted that evictions were increasing prior to that..
+NOTE: PROC FREQ
+NOTE: Output dataset year_temp has 5 observations and 2 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SGPLOT data=year_temp
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg

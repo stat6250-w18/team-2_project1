@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T22:15:00Z",
+  "_captured_run_id": "r_3b538880bbed4e538f9297268b39f5bd",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote eviction_raw (16 rows, 27 columns).",
+    "NOTE: Wrote eviction_analytic_file (16 rows, 24 columns).",
+    "NOTE: Wrote new_eviction_file (16 rows, 25 columns).",
+    "NOTE: PROC PRINT completed: 16 observations printed, 24 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

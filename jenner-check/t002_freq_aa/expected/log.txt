@@ -1,0 +1,39 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA eviction_raw
+
+NOTE: Processing inline DATALINES (17 lines)
+
+NOTE: Read 17 rows from DATALINES.
+NOTE: Wrote eviction_raw (17 rows, 27 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA eviction_analytic_file
+
+
+NOTE: Read 17 rows from eviction_raw.
+NOTE: Wrote eviction_analytic_file (17 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: Which supervisor district was evicted the most due to development?.
+NOTE: Option TITLE2 changed to Rationale: This will help each district identify if people are being evicted due to development and if so, a project plan to improve it..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, we can find the district number with the most evictions listed from greatest to least due to development..
+NOTE: Option FOOTNOTE2 changed to It seems like Supervising District 6 had the most evictions due to development..
+NOTE: Option FOOTNOTE3 changed to However, this does not specifiy which neighborhoods in the district so a follow-up analysis would be useful..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research Question: Which neighborhoods were evicted due to illegal use the most?.
+NOTE: Option TITLE2 changed to Rationale: This could help us better understand use of illegal substances so the city can apply resources to help the problem..
+NOTE: Option FOOTNOTE1 changed to Based on the above output, we can find which neighborhood was evicted listed from greatest to least due to illegal use..
+NOTE: Option FOOTNOTE2 changed to The neighborhood with the most evictions due to illegal use is Mission..
+NOTE: Option FOOTNOTE3 changed to The second neighborhood with the most evictions due to illegal use is Tenderloin..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE changed to Research Question: Which neighborhoods were evicted the most due to failure of signing the renewal?.
+NOTE: Option TITLE2 changed to Rationale: This could help us better understand the relationship between the variable 'Neighborhoods___Analysis_Boundar' and 'Failure_to_Sign_Renewal'.
+NOTE: Option FOOTNOTE1 changed to Based on the above output, we can find which neighborhoods was evicted listed from greatest to least due to failure of signing the renewal..
+NOTE: Option FOOTNOTE2 changed to North Beach had the most evictions due to failure to sign the renewal..
+NOTE: Option FOOTNOTE3 changed to The second neighborhood with the most evictions due to failure to sign the renewal is Bayview Hunters Point..
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
